@@ -1,0 +1,24 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+
+.navbar .logo {
+    color: #efc85d;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.navbar .admin-panel {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.navbar .profile {
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 10px;
+    background-color: rgb(237, 235, 235);
+}

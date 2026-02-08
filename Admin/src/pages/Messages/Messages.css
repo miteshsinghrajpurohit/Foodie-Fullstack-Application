@@ -1,0 +1,56 @@
+/* General Styles */
+
+
+/* Messages Container */
+.messages-container {
+    max-width: 800px;
+    margin: 5px 0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Single Message */
+.message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.message:hover {
+    background-color: #f9f9f9;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.message p {
+    margin: 10px 0;
+}
+
+.message-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.message-email {
+    font-size: 1em;
+    font-weight: bold;
+
+    color: #666;
+}
+
+.message-content {
+    font-size: 1em;
+    font-weight: bold;
+
+    color: #555;
+}
+
+/* Centering No Messages Available */
+.text-center {
+    text-align: center;
+    font-size: 1.2em;
+    color: #666;
+}
